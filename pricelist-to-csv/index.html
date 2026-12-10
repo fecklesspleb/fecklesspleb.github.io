@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-HPLgOKDqbKa9QaN1StoX7+WTUzJuT9HsQAkLpVa0vKU='; worker-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>PDF &amp; Excel price list to Shopify / WooCommerce CSV</title>
+<meta name="description" content="Turn a supplier&#x27;s PDF or Excel price list into a Shopify or WooCommerce product CSV, or convert WooCommerce ↔ Shopify CSVs. Runs locally; nothing is uploaded.">
+<meta name="google-site-verification" content="myAeM8IsaERrXEy0f7eoMv6mv3flfvHV-nVbBdnWJD8" />
+<link rel="canonical" href="https://fecklesspleb.github.io/pricelist-to-csv/">
+<link rel="alternate" hreflang="en" href="https://fecklesspleb.github.io/pricelist-to-csv/">
+<link rel="alternate" hreflang="es" href="https://fecklesspleb.github.io/pricelist-to-csv/es/">
+<link rel="alternate" hreflang="de" href="https://fecklesspleb.github.io/pricelist-to-csv/de/">
+<link rel="alternate" hreflang="pt-BR" href="https://fecklesspleb.github.io/pricelist-to-csv/pt/">
+<link rel="alternate" hreflang="x-default" href="https://fecklesspleb.github.io/pricelist-to-csv/">
+<meta property="og:title" content="PDF &amp; Excel price list to Shopify / WooCommerce CSV">
+<meta property="og:description" content="Turn a supplier&#x27;s PDF or Excel price list into a Shopify or WooCommerce product CSV, or convert WooCommerce ↔ Shopify CSVs. Runs locally; nothing is uploaded.">
+<meta property="og:url" content="https://fecklesspleb.github.io/pricelist-to-csv/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="PDF &amp; Excel price list to Shopify / WooCommerce CSV">
+<meta name="twitter:description" content="Turn a supplier&#x27;s PDF or Excel price list into a Shopify or WooCommerce product CSV, or convert WooCommerce ↔ Shopify CSVs. Runs locally; nothing is uploaded.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "PDF & Excel price list to Shopify / WooCommerce CSV",
+  "url": "https://fecklesspleb.github.io/pricelist-to-csv/",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any (web browser)",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}
+</script>
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="assets/style.css">
+<script type="module" src="assets/paid-link.js"></script>
+</head>
+<body>
+<header class="wrap">
+  <p class="brand"><a href="./">PriceList&nbsp;→&nbsp;CSV</a></p>
+  <nav class="tools"><a href="convert.html">PDF price list</a> <a href="spreadsheet.html">Excel / CSV price list</a> <a href="migrate.html">WooCommerce ↔ Shopify</a></nav>
+</header>
+<nav aria-label="Language">
+<p class="wrap langs" id="lang-switch"><span class="small">Language:</span> <span lang="en" aria-current="true">English</span> <a href="es/" hreflang="es" lang="es">Español</a> <a href="de/" hreflang="de" lang="de">Deutsch</a> <a href="pt/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></p>
+</nav>
+<main class="wrap">
+  <section class="hero">
+    <h1>Supplier price list → product import CSV</h1>
+    <p class="lead">Drop in the PDF or Excel price list your supplier sent. Get a CSV you can import into Shopify or WooCommerce, with SKU, title, price, cost, compare-at price, vendor and barcode filled in.</p>
+    <p><a class="btn" href="convert.html">Convert a PDF now (free)</a> <a class="btn ghost" href="spreadsheet.html">Convert Excel / CSV</a></p>
+    <p class="small">Runs 100% in your browser. Your file is never uploaded anywhere.</p>
+  </section>
+
+  <section>
+    <h2>Three converters</h2>
+    <div class="tiers cards">
+      <div class="tier"><h3>PDF price list</h3><p>For PDFs with selectable text, including multi-page lists and side-by-side tables.</p><p><a href="convert.html">Convert a PDF →</a></p></div>
+      <div class="tier"><h3>Excel or CSV price list</h3><p>For .xlsx, .csv and .tsv files, separated by commas, semicolons or tabs.</p><p><a href="spreadsheet.html">Convert Excel / CSV →</a></p></div>
+      <div class="tier"><h3>WooCommerce ↔ Shopify</h3><p>Switching platforms? Convert a WooCommerce product export into a Shopify CSV, or the other way round, with variants, images and stock.</p><p><a href="migrate.html">Convert an export →</a></p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Who it&#x27;s for</h2>
+    <ul>
+      <li>Shop owners adding a new supplier&#x27;s catalog without retyping it.</li>
+      <li>Store assistants and freelancers who get price lists as PDFs or spreadsheets and need an import file.</li>
+      <li>Merchants moving products between WooCommerce and Shopify.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <ol>
+      <li>Open your file. No sign-up.</li>
+      <li>The tool finds the columns (including Spanish, German and Portuguese headers such as “Precio”, “Artikelnummer” or “Descrição”) and shows a preview.</li>
+      <li>You confirm which column is SKU, title, price, cost and so on, and can set a vendor name or a markup on cost.</li>
+      <li>Download a CSV with Shopify&#x27;s current product CSV headers, Shopify&#x27;s older (legacy) headers, or WooCommerce&#x27;s product importer headers. Products are created as drafts by default so you can review them first.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Number and currency formats</h2>
+    <p>The tool detects 1,234.56 and 1.234,56 in your file; you can override it under Number format. The CSV always uses a dot as the decimal separator and no currency symbol (for example 1234.56), which is what the Shopify and WooCommerce importers expect. Currencies are not converted.</p>
+  </section>
+
+  <section class="tiers">
+    <div class="tier">
+      <h2>Free</h2>
+      <ul>
+      <li>Full preview of every row, no watermark.</li>
+      <li>CSV download of the first 25 products.</li>
+      <li>No sign-up, no upload.</li>
+    </ul>
+      <p><a class="btn" href="convert.html">Use the free converters</a></p>
+    </div>
+    <div class="tier">
+      <h2>Unlimited offline copy</h2>
+      <ul>
+        <li>A copy you download and run on your computer, with no product cap.</li>
+        <li data-offline-v="1">Covers the PDF price list converter.</li>
+        <li data-offline-v="2" hidden>Covers all three converters: PDF, Excel / CSV and WooCommerce ↔ Shopify.</li>
+        <li><span class="paid-price">$19 one-time</span>.</li>
+      </ul>
+      <p id="buy-wrap" data-paid-live hidden><a class="btn ghost paid" data-live-label="Buy the offline copy — $19 one-time" href="#">Buy the offline copy — $19 one-time</a></p>
+      <p class="small" data-paid-live hidden>30-day full refund if it doesn&#x27;t convert your file. Please test your file with the free version first.</p>
+      <p class="small" id="paid-soon" data-paid-off>The unlimited offline copy is not on sale yet. A buy button will appear here when it is.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>What it does not do</h2>
+    <ul>
+      <li><strong>Scanned or image-only PDFs are not supported.</strong> There is no OCR. If you can't select the text in your PDF viewer, this tool can't read it.</li>
+      <li>It does not import images from PDFs or spreadsheets, or assign categories from Shopify's taxonomy.</li>
+      <li>It does not connect to your store. You import the CSV yourself.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Privacy</h2>
+    <p>Your files are processed locally in your browser. PDFs are read with the open-source pdf.js library, which is served from this site. Nothing is uploaded, and this site has no analytics, no trackers, no cookies and no server-side code.</p>
+  </section>
+
+  <section>
+    <h2>No guarantee</h2>
+    <p>File layouts vary a lot, and extraction can be wrong. Always review the CSV before you import it, and try a small import first. The software is provided as is, without warranty (MIT License).</p>
+  </section>
+</main>
+<footer class="wrap small">
+  <p class="notaffil">Compatible with the Shopify and WooCommerce product CSV import formats. Not affiliated with, endorsed by, or sponsored by Shopify Inc. or WooCommerce / Automattic. Shopify and WooCommerce are trademarks of their respective owners.</p>
+  <p>Open source, MIT License. PDF parsing by pdf.js (Apache-2.0).</p>
+</footer>
+</body>
+</html>
