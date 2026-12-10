@@ -1,0 +1,280 @@
+{
+ "site": "https://fecklesspleb.github.io/plate-estimate/",
+ "photo": "/workspace/bolt/plate-seo/nettest/test-meal.jpg",
+ "photoBytes": 184565,
+ "steps": [
+  "page loaded; requests so far 8",
+  "scan finished"
+ ],
+ "statusText": "Done. Check the guess, then set the portion.",
+ "guesses": [
+  "Sushi · 94%",
+  "Sashimi · 5%",
+  "Scallops · 0%"
+ ],
+ "estimateVisible": true,
+ "estimateText": "About 170–290 kcal\n      Sushi. Typical serving: 1 roll (8 pieces) (240 g). Source: USDA FoodData Central 2708959, Sushi, NFS. Not affiliated with USDA.\n      Estimate, not a measurement.",
+ "harEntries": 15,
+ "cookiesStripped": 0,
+ "cdpRequests": [
+  {
+   "phase": "load",
+   "url": "https://fecklesspleb.github.io/plate-estimate/?nettest=1796922112397",
+   "method": "GET",
+   "type": "Document",
+   "bodySize": 0,
+   "bodySnippet": "",
+   "imageFlags": [],
+   "status": 200
+  },
+  {
+   "phase": "load",
+   "url": "https://fecklesspleb.github.io/plate-estimate/assets/style.css",
+   "method": "GET",
+   "type": "Stylesheet",
+   "bodySize": 0,
+   "bodySnippet": "",
+   "imageFlags": [],
+   "status": 200
+  },
+  {
+   "phase": "load",
+   "url": "https://fecklesspleb.github.io/plate-estimate/assets/config.js",
+   "method": "GET",
+   "type": "Script",
+   "bodySize": 0,
+   "bodySnippet": "",
+   "imageFlags": [],
+   "status": 200
+  },
+  {
+   "phase": "load",
+   "url": "https://fecklesspleb.github.io/plate-estimate/assets/app.js",
+   "method": "GET",
+   "type": "Script",
+   "bodySize": 0,
+   "bodySnippet": "",
+   "imageFlags": [],
+   "status": 200
+  },
+  {
+   "phase": "load",
+   "url": "https://fecklesspleb.github.io/plate-estimate/assets/core.js",
+   "method": "GET",
+   "type": "Script",
+   "bodySize": 0,
+   "bodySnippet": "",
+   "imageFlags": [],
+   "status": 200
+  },
+  {
+   "phase": "load",
+   "url": "https://fecklesspleb.github.io/plate-estimate/assets/model.js",
+   "method": "GET",
+   "type": "Script",
+   "bodySize": 0,
+   "bodySnippet": "",
+   "imageFlags": [],
+   "status": 200
+  },
+  {
+   "phase": "load",
+   "url": "https://fecklesspleb.github.io/plate-estimate/vendor/ort/ort.wasm.min.mjs",
+   "method": "GET",
+   "type": "Script",
+   "bodySize": 0,
+   "bodySnippet": "",
+   "imageFlags": [],
+   "status": 200
+  },
+  {
+   "phase": "load",
+   "url": "https://fecklesspleb.github.io/plate-estimate/data/dishes.json",
+   "method": "GET",
+   "type": "Fetch",
+   "bodySize": 0,
+   "bodySnippet": "",
+   "imageFlags": [],
+   "status": 200
+  },
+  {
+   "phase": "photo-scan",
+   "url": "https://fecklesspleb.github.io/plate-estimate/model/manifest.json",
+   "method": "GET",
+   "type": "Fetch",
+   "bodySize": 0,
+   "bodySnippet": "",
+   "imageFlags": [],
+   "status": 200
+  },
+  {
+   "phase": "photo-scan",
+   "url": "blob:https://fecklesspleb.github.io/f39d2f74-b07c-4fb0-bce6-3e1fbc72517e",
+   "method": "GET",
+   "type": "Image",
+   "bodySize": 0,
+   "bodySnippet": "",
+   "imageFlags": [],
+   "status": 200
+  },
+  {
+   "phase": "photo-scan",
+   "url": "https://fecklesspleb.github.io/plate-estimate/model/model_q8.onnx.part0",
+   "method": "GET",
+   "type": "Fetch",
+   "bodySize": 0,
+   "bodySnippet": "",
+   "imageFlags": [],
+   "status": 200
+  },
+  {
+   "phase": "photo-scan",
+   "url": "https://fecklesspleb.github.io/plate-estimate/model/model_q8.onnx.part1",
+   "method": "GET",
+   "type": "Fetch",
+   "bodySize": 0,
+   "bodySnippet": "",
+   "imageFlags": [],
+   "status": 200
+  },
+  {
+   "phase": "photo-scan",
+   "url": "https://fecklesspleb.github.io/plate-estimate/vendor/ort/ort-wasm-simd-threaded.mjs",
+   "method": "GET",
+   "type": "Script",
+   "bodySize": 0,
+   "bodySnippet": "",
+   "imageFlags": [],
+   "status": 200
+  },
+  {
+   "phase": "photo-scan",
+   "url": "https://fecklesspleb.github.io/plate-estimate/vendor/ort/ort-wasm-simd-threaded.wasm",
+   "method": "GET",
+   "type": "Fetch",
+   "bodySize": 0,
+   "bodySnippet": "",
+   "imageFlags": [],
+   "status": 200
+  },
+  {
+   "phase": "photo-scan",
+   "url": "https://plate-estimate.goatcounter.com/count?p=scan&e=true",
+   "method": "GET",
+   "type": "Fetch",
+   "bodySize": 0,
+   "bodySnippet": "",
+   "imageFlags": [],
+   "status": 200
+  }
+ ],
+ "pageRequests": [
+  {
+   "phase": "load",
+   "url": "https://fecklesspleb.github.io/plate-estimate/?nettest=1796922112397",
+   "method": "GET",
+   "type": "document",
+   "postDataSize": 0
+  },
+  {
+   "phase": "load",
+   "url": "https://fecklesspleb.github.io/plate-estimate/assets/style.css",
+   "method": "GET",
+   "type": "stylesheet",
+   "postDataSize": 0
+  },
+  {
+   "phase": "load",
+   "url": "https://fecklesspleb.github.io/plate-estimate/assets/config.js",
+   "method": "GET",
+   "type": "script",
+   "postDataSize": 0
+  },
+  {
+   "phase": "load",
+   "url": "https://fecklesspleb.github.io/plate-estimate/assets/app.js",
+   "method": "GET",
+   "type": "script",
+   "postDataSize": 0
+  },
+  {
+   "phase": "load",
+   "url": "https://fecklesspleb.github.io/plate-estimate/assets/core.js",
+   "method": "GET",
+   "type": "script",
+   "postDataSize": 0
+  },
+  {
+   "phase": "load",
+   "url": "https://fecklesspleb.github.io/plate-estimate/assets/model.js",
+   "method": "GET",
+   "type": "script",
+   "postDataSize": 0
+  },
+  {
+   "phase": "load",
+   "url": "https://fecklesspleb.github.io/plate-estimate/vendor/ort/ort.wasm.min.mjs",
+   "method": "GET",
+   "type": "script",
+   "postDataSize": 0
+  },
+  {
+   "phase": "load",
+   "url": "https://fecklesspleb.github.io/plate-estimate/data/dishes.json",
+   "method": "GET",
+   "type": "fetch",
+   "postDataSize": 0
+  },
+  {
+   "phase": "photo-scan",
+   "url": "https://fecklesspleb.github.io/plate-estimate/model/manifest.json",
+   "method": "GET",
+   "type": "fetch",
+   "postDataSize": 0
+  },
+  {
+   "phase": "photo-scan",
+   "url": "blob:https://fecklesspleb.github.io/f39d2f74-b07c-4fb0-bce6-3e1fbc72517e",
+   "method": "GET",
+   "type": "image",
+   "postDataSize": 0
+  },
+  {
+   "phase": "photo-scan",
+   "url": "https://fecklesspleb.github.io/plate-estimate/model/model_q8.onnx.part0",
+   "method": "GET",
+   "type": "fetch",
+   "postDataSize": 0
+  },
+  {
+   "phase": "photo-scan",
+   "url": "https://fecklesspleb.github.io/plate-estimate/model/model_q8.onnx.part1",
+   "method": "GET",
+   "type": "fetch",
+   "postDataSize": 0
+  },
+  {
+   "phase": "photo-scan",
+   "url": "https://fecklesspleb.github.io/plate-estimate/vendor/ort/ort-wasm-simd-threaded.mjs",
+   "method": "GET",
+   "type": "script",
+   "postDataSize": 0
+  },
+  {
+   "phase": "photo-scan",
+   "url": "https://fecklesspleb.github.io/plate-estimate/vendor/ort/ort-wasm-simd-threaded.wasm",
+   "method": "GET",
+   "type": "fetch",
+   "postDataSize": 0
+  },
+  {
+   "phase": "photo-scan",
+   "url": "https://plate-estimate.goatcounter.com/count?p=scan&e=true",
+   "method": "GET",
+   "type": "fetch",
+   "postDataSize": 0
+  }
+ ],
+ "websockets": [],
+ "beacons": []
+}
